@@ -8,7 +8,7 @@
 [![Versus · Claude](https://img.shields.io/badge/Versus%20·%20Claude-VS%20Marketplace-c47a00?logo=visual-studio-code&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=JasmineMoreira.versus-claude)
 [![License](https://img.shields.io/badge/license-Proprietary-red)](./LICENSE)
 [![Author](https://img.shields.io/badge/author-Jasmine%20Moreira-blueviolet)](https://github.com/jasminemoreira)
-[![IACDM](https://img.shields.io/badge/methodology-IACDM-4a1942)](./docs/iacdm.pdf)
+[![IACDM](https://img.shields.io/badge/methodology-IACDM-4a1942)](https://arxiv.org/abs/2604.16399)
 
 *The AI proposes. Versus critiques.*
 
@@ -214,9 +214,7 @@ flowchart TD
 
 The full IACDM technical foundation is documented in:
 
-📄 **[IACDM: Interactive Adversarial Convergence Development Methodology — Technical Foundation](./docs/iacdm.pdf)**
-
-📑 **[Preprint — TechRxiv (IEEE)](https://www.techrxiv.org)** · *Jasmine Moreira, 2026*
+📑 **[Preprint — arXiv:2604.16399](https://arxiv.org/abs/2604.16399)** · *Jasmine Moreira, 2026*
 
 ---
 
@@ -292,7 +290,7 @@ The lenses and critique model implemented in Versus are grounded in:
 - METR (2025). Measuring the Impact of Early-2025 AI on Experienced Developer Productivity. *arXiv:2507.09089*.
 - Popper, K. (1959). *The Logic of Scientific Discovery*. Hutchinson.
 
-Full reference list in the [IACDM technical document](./docs/iacdm.pdf).
+Full reference list in the [IACDM preprint (arXiv:2604.16399)](https://arxiv.org/abs/2604.16399).
 
 ---
 
